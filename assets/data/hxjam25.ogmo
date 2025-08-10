@@ -1,0 +1,198 @@
+{
+  "name": "hxjam25",
+  "ogmoVersion": "3.4.0",
+  "levelPaths": ["."],
+  "backgroundColor": "#282c34ff",
+  "gridColor": "#3c4049cc",
+  "anglesRadians": true,
+  "directoryDepth": 5,
+  "layerGridDefaultSize": {"x": 12, "y": 12},
+  "levelDefaultSize": {"x": 320, "y": 240},
+  "levelMinSize": {"x": 144, "y": 132},
+  "levelMaxSize": {"x": 4096, "y": 4096},
+  "levelValues": [],
+  "defaultExportMode": ".json",
+  "compactExport": false,
+  "externalScript": "",
+  "playCommand": "xcopy .\\ ..\\..\\export\\windows\\bin\\assets\\data\\ /K /D /H /Y && cd ..\\..\\export\\windows\\bin && Koruney.exe",
+  "entityTags": [],
+  "layers": [
+    {
+      "definition": "entity",
+      "name": "entities",
+      "gridSize": {"x": 12, "y": 12},
+      "exportID": "57047042",
+      "requiredTags": [],
+      "excludedTags": []
+    },
+    {
+      "definition": "tile",
+      "name": "tiles",
+      "gridSize": {"x": 12, "y": 12},
+      "exportID": "56960434",
+      "exportMode": 0,
+      "arrayMode": 0,
+      "defaultTileset": "tileset"
+    },
+    {
+      "definition": "tile",
+      "name": "bg",
+      "gridSize": {"x": 12, "y": 12},
+      "exportID": "57993363",
+      "exportMode": 0,
+      "arrayMode": 0,
+      "defaultTileset": "tileset"
+    }
+  ],
+  "entities": [
+    {
+      "exportID": "57010308",
+      "name": "player",
+      "limit": -1,
+      "size": {"x": 14, "y": 20},
+      "origin": {"x": 0, "y": 0},
+      "originAnchored": true,
+      "shape": {
+        "label": "Rectangle",
+        "points": [
+          {"x": -1, "y": -1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": 1}
+        ]
+      },
+      "color": "#ff0000ff",
+      "tileX": true,
+      "tileY": true,
+      "tileSize": {"x": 14, "y": 20},
+      "resizeableX": false,
+      "resizeableY": false,
+      "rotatable": false,
+      "rotationDegrees": 360,
+      "canFlipX": false,
+      "canFlipY": false,
+      "canSetColor": false,
+      "hasNodes": false,
+      "nodeLimit": 0,
+      "nodeDisplay": 0,
+      "nodeGhost": true,
+      "tags": [],
+      "values": [],
+      "texture": "flowplayer.png",
+      "textureImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAUCAYAAAC9BQwsAAAAAXNSR0IArs4c6QAAAW9JREFUOI2Nki1Pw0AYx/93mTmHWgpZkE1I9g3A9NwECBLs6hCAnuADIJYlGDKBGxKSiW3JXIs4OzIx1WQJWQhbqnDneojurte3ZI/p8/Z77p7/Fagxj1HlMarq6rWQWg+UWg8Oh21IybgWbujmQwZqP5QJaXiMqmDVNw283QMWIg30F0ChRzVMdNIFprdpwZ+Uj1wI4PIV+H3LroqFyE3/eLwucdwfIxhlMSnevwrSdvM0LuzYdNOpcQQA2EU/ptlxW7k4aLrgcaRoKBPC48hA2p6n35U+jyOEMiFUq2qr5rit3Nf2g1UfHqOKmOfYq8r9yUF7Vqqqi1UWjK7A/UlZVV0EkL5bxduGMiHEBpwOUWefxOxiBGn3DKBzxIYAQJ5egG0E9AAA+Oqeg20EdnNlktkvB+Do7gEYvgAAtu/3Jn8M4G8o4HSI0nAO3M6WYPtT5WwJthHZwIJRO9CNRX87W5bAkjh2vJsrYufsHf8B0hu4XprZl8EAAAAASUVORK5CYII="
+    },
+    {
+      "exportID": "70778773",
+      "name": "who",
+      "limit": -1,
+      "size": {"x": 15, "y": 20},
+      "origin": {"x": 0, "y": 0},
+      "originAnchored": true,
+      "shape": {
+        "label": "Rectangle",
+        "points": [
+          {"x": -1, "y": -1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": 1}
+        ]
+      },
+      "color": "#ff0000ff",
+      "tileX": false,
+      "tileY": false,
+      "tileSize": {"x": 15, "y": 20},
+      "resizeableX": false,
+      "resizeableY": false,
+      "rotatable": false,
+      "rotationDegrees": 360,
+      "canFlipX": false,
+      "canFlipY": false,
+      "canSetColor": false,
+      "hasNodes": false,
+      "nodeLimit": 0,
+      "nodeDisplay": 0,
+      "nodeGhost": true,
+      "tags": [],
+      "values": []
+    },
+    {
+      "exportID": "76290023",
+      "name": "gnopus",
+      "limit": -1,
+      "size": {"x": 18, "y": 20},
+      "origin": {"x": 0, "y": 0},
+      "originAnchored": true,
+      "shape": {
+        "label": "Rectangle",
+        "points": [
+          {"x": -1, "y": -1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": 1}
+        ]
+      },
+      "color": "#ff0000ff",
+      "tileX": false,
+      "tileY": false,
+      "tileSize": {"x": 18, "y": 20},
+      "resizeableX": false,
+      "resizeableY": false,
+      "rotatable": false,
+      "rotationDegrees": 360,
+      "canFlipX": false,
+      "canFlipY": false,
+      "canSetColor": false,
+      "hasNodes": false,
+      "nodeLimit": 0,
+      "nodeDisplay": 0,
+      "nodeGhost": true,
+      "tags": [],
+      "values": []
+    },
+    {
+      "exportID": "82619548",
+      "name": "floodswitch",
+      "limit": -1,
+      "size": {"x": 16, "y": 40},
+      "origin": {"x": 0, "y": 0},
+      "originAnchored": true,
+      "shape": {
+        "label": "Rectangle",
+        "points": [
+          {"x": -1, "y": -1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": -1},
+          {"x": -1, "y": 1},
+          {"x": 1, "y": 1}
+        ]
+      },
+      "color": "#ff0000ff",
+      "tileX": false,
+      "tileY": false,
+      "tileSize": {"x": 16, "y": 16},
+      "resizeableX": false,
+      "resizeableY": false,
+      "rotatable": false,
+      "rotationDegrees": 360,
+      "canFlipX": false,
+      "canFlipY": false,
+      "canSetColor": false,
+      "hasNodes": false,
+      "nodeLimit": 0,
+      "nodeDisplay": 0,
+      "nodeGhost": true,
+      "tags": [],
+      "values": []
+    }
+  ],
+  "tilesets": [
+    {"label": "tileset", "path": "../images/tilemap.png", "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAB4CAMAAAAOusbgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAABRUExURf8MAICqbzc/JIeWODQ0NAAAAGcgJJK8jrC+acUlHOVBOMbbwv///9Tk7GFZWd8dHfmWoXSClJ2uuJutt7nS2NWgbcV2K1olEU0OBnszEQAAAMPw7mQAAAAbdFJOU///////////////////////////////////ACc0CzUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAYdEVYdFNvZnR3YXJlAFBhaW50Lk5FVCA1LjEuNBLfpoMAAAC2ZVhJZklJKgAIAAAABQAaAQUAAQAAAEoAAAAbAQUAAQAAAFIAAAAoAQMAAQAAAAIAAAAxAQIAEAAAAFoAAABphwQAAQAAAGoAAAAAAAAAYAAAAAEAAABgAAAAAQAAAFBhaW50Lk5FVCA1LjEuNAADAACQBwAEAAAAMDIzMAGgAwABAAAAAQAAAAWgBAABAAAAlAAAAAAAAAACAAEAAgAEAAAAUjk4AAIABwAEAAAAMDEwMAAAAADX5rshveZftAAAAahJREFUaEPt1WFPwjAUhWE6cBuwCYii9v//UG9777qWpEiWcPjAeUe6CokPd05Y5TnXWM75VL4vW2d5v7Fk95ba5HvvW8t74ey3yNZ1nYvJ2Z6U6nDfr/uYnBJ3G97utvJQ2GTZNN3e6hp9MrCyH+SIi5yyCjgJmzrc7hTetcKFh06+atxeJ967DJZ9BbarHFsAz3iAO2mG7U1U4GnasN4JWwrHccOpCo9yxEVOWUrqumTiKhzvshuwXeXYNfyuLbvU/8HzvH1fmzLfh3ta4W2b0PAGyptLt8tgm/dq4hKOro5d/juJOe0L+CAdj8dDeanvmthuLSnA0Q1y8QEiS9oP4zCMo645PE0b1gKzcaWbE6fyj8x8f4p9hE7+LH1K53Mdto1Uh/Mfvi7zYdfhYRXw92U+7PWHtcr/4D+/82GvP6xiYnsOksDy9fgk+FkTP+tS250lvcrEhEFN303wCMMiDIswLMKwCMMiDIswLMKwCMMiDIswLMKwCMMiDIswLMKwCMMiDIswLMKwCMMiDIswLMKwCMMiDIswLMKwCMMiDIswrFeDvf8DQIdXlQvqEbcAAAAASUVORK5CYII=", "tileWidth": 12, "tileHeight": 12, "tileSeparationX": 0, "tileSeparationY": 0, "tileMarginX": 0, "tileMarginY": 0}
+  ]
+}
